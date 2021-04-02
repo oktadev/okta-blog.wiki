@@ -38,6 +38,27 @@ When that template is rendered, it will expand to look like this:
 >
 > **NOTE:** You can also use the Okta Admin Console to create your app. See [Create a Web App](https://developer.okta.com/docs/guides/sign-into-web-app/-/create-okta-application/) for more information.
 
+# Examples
+
+Here are some real world examples of how to use the CLI template:
+
+```
+{% include setup/cli.md type="spa" framework="Angular" loginRedirectUri="http://localhost:4200/callback" %}
+```
+
+```
+{% include setup/cli.md type="web" framework="Okta Spring Boot Starter" %}
+```
+
+```
+{% include setup/cli.md type="web" loginRedirectUri="http://localhost:8080/authorization-code/callback" %}
+```
+
+```
+{% include setup/cli.md type="native" loginRedirectUri="com.okta.dev-133337:/callback" logoutRedirectUri="com.okta.dev-133337:/callback" %}
+```
+
+
 # Details
 
 The CLI template is located in [_source/_includes/setup/cli.md](https://github.com/oktadeveloper/okta-blog/blob/main/_source/_includes/setup/cli.md)
